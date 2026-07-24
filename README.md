@@ -4,7 +4,7 @@
 ### _Plugin QGIS para padronização Automática de Atributos ONR RGI DIGITAL_
 #### Esta aplicação gera automaticamente campos de atributos da tabela em um shapefile, facilitando o preenchimento correto dos dados exigidos pelo sistema de Registro Digital de Imóveis - RGI Digital
 # 1 - Instalação Manual
-#### a) Faça o download do pacote
+#### a) Faça o download do pacote -> Click em CODE -> Download -> zip
 #### b) Abra o QGIS > Complementos> Instalar e Gerenciar Complementos > Instalar a patir do zip
 #### c) Selecione o arquivo PadraoONR.zip
 #### d) Instalar
